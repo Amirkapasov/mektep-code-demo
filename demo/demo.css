@@ -1,0 +1,17 @@
+/* Плашка демо-версии (только в сборке для GitHub Pages). */
+.demo-badge {
+  position: fixed; left: 12px; bottom: 12px; z-index: 900;
+  display: flex; align-items: center; gap: 8px; max-width: calc(100vw - 24px);
+  padding: 6px 6px 6px 12px; border-radius: 999px;
+  background: var(--surface); color: var(--text-2); border: 1px solid var(--border);
+  box-shadow: var(--shadow-md); font-size: 12.5px;
+}
+.demo-badge b { color: var(--brand-ink); font-weight: 700; }
+.demo-badge button {
+  height: 26px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--border-2);
+  background: var(--surface-2); color: var(--text); font: inherit; font-weight: 500; cursor: pointer;
+}
+.demo-badge button:hover { border-color: var(--brand); color: var(--brand-ink); }
+@media (max-width: 640px) { .demo-badge span { display: none; } }
+/* Плашка демо не должна закрывать кнопку «Сдать тест». */
+.quiz-bar { bottom: 60px; }
